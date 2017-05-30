@@ -1,3 +1,3 @@
 # My links
 
-(AWS)[aws]
+* [AWS](aws)
